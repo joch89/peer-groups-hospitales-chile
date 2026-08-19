@@ -143,9 +143,14 @@ docs/
   informe_tripod_ai.pdf            informe metodológico (formato TRIPOD-AI)
   informe_aplicacion.pdf           aplicación a los indicadores de eficiencia
   carrusel_peer_groups.pdf         resumen visual
-  informes/*.html                  informe del modelo y tablero de indicadores
   fig/, fig_ind/                   figuras
 ```
+
+El informe interactivo del modelo y el tablero de indicadores se publican aparte, para no
+cargar el repositorio con 10 MB de HTML:
+
+- [Informe del modelo](https://joch89.github.io/proyectos.github.io/informes/peer-groups-3-modelo.html)
+- [Tablero de indicadores por grupo](https://joch89.github.io/proyectos.github.io/informes/peer-groups-3-tablero.html)
 
 ### Alcance de la reproducción
 
