@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Los resultados se regeneran con Docker; se versionan solo los de referencia
+# (data/referencia_grupos.csv). outputs/ es efimero.
+outputs/

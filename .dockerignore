@@ -1,0 +1,10 @@
+.git/
+.gitignore
+outputs/
+docs/
+README.md
+LICENSE
+__pycache__/
+*.pyc
+.venv/
+*.md

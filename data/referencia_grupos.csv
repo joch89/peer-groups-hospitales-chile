@@ -1,0 +1,401 @@
+﻿anio,cod_hospital,segmento,grupo_ancla,etiqueta
+2019,101100,general,0,Alto vol. · compl. media
+2019,102100,general,0,Alto vol. · compl. media
+2019,103100,general,0,Alto vol. · compl. media
+2019,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,104100,general,0,Alto vol. · compl. media
+2019,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,105100,general,0,Alto vol. · compl. media
+2019,105101,general,0,Alto vol. · compl. media
+2019,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,106100,general,0,Alto vol. · compl. media
+2019,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2019,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,107100,general,0,Alto vol. · compl. media
+2019,107101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,108100,general,0,Alto vol. · compl. media
+2019,108101,general,0,Alto vol. · compl. media
+2019,109100,general,0,Alto vol. · compl. media
+2019,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2019,110100,general,0,Alto vol. · compl. media
+2019,110120,general,0,Alto vol. · compl. media
+2019,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,111100,general,0,Alto vol. · compl. media
+2019,111101,general,0,Alto vol. · compl. media
+2019,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2019,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2019,112101,general,0,Alto vol. · compl. media
+2019,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2019,112103,monográfico,-1,Institutos monográficos
+2019,112104,monográfico,-1,Institutos monográficos
+2019,113100,general,0,Alto vol. · compl. media
+2019,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2019,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,113180,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,114101,general,0,Alto vol. · compl. media
+2019,114103,general,0,Alto vol. · compl. media
+2019,114105,general,0,Alto vol. · compl. media
+2019,115100,general,0,Alto vol. · compl. media
+2019,115107,general,0,Alto vol. · compl. media
+2019,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,116100,general,0,Alto vol. · compl. media
+2019,116105,general,0,Alto vol. · compl. media
+2019,116108,general,0,Alto vol. · compl. media
+2019,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,117101,general,0,Alto vol. · compl. media
+2019,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,118100,general,0,Alto vol. · compl. media
+2019,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,119100,general,0,Alto vol. · compl. media
+2019,120101,general,0,Alto vol. · compl. media
+2019,121109,general,0,Alto vol. · compl. media
+2019,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,122100,general,0,Alto vol. · compl. media
+2019,123100,general,0,Alto vol. · compl. media
+2019,124105,general,0,Alto vol. · compl. media
+2019,125100,general,0,Alto vol. · compl. media
+2019,126100,general,0,Alto vol. · compl. media
+2019,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2019,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,101100,general,0,Alto vol. · compl. media
+2020,102100,general,0,Alto vol. · compl. media
+2020,103100,general,0,Alto vol. · compl. media
+2020,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,104100,general,0,Alto vol. · compl. media
+2020,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,105100,general,0,Alto vol. · compl. media
+2020,105101,general,0,Alto vol. · compl. media
+2020,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,106100,general,0,Alto vol. · compl. media
+2020,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2020,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,107100,general,0,Alto vol. · compl. media
+2020,107101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,108100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,108101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,109100,general,0,Alto vol. · compl. media
+2020,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2020,110100,general,0,Alto vol. · compl. media
+2020,110120,general,0,Alto vol. · compl. media
+2020,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,111100,general,0,Alto vol. · compl. media
+2020,111101,general,0,Alto vol. · compl. media
+2020,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2020,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2020,112101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2020,112103,monográfico,-1,Institutos monográficos
+2020,112104,monográfico,-1,Institutos monográficos
+2020,113100,general,0,Alto vol. · compl. media
+2020,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2020,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,113180,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,114101,general,0,Alto vol. · compl. media
+2020,114103,general,0,Alto vol. · compl. media
+2020,114105,general,0,Alto vol. · compl. media
+2020,115100,general,0,Alto vol. · compl. media
+2020,115107,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,116100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,116105,general,0,Alto vol. · compl. media
+2020,116108,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,117101,general,0,Alto vol. · compl. media
+2020,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,118100,general,0,Alto vol. · compl. media
+2020,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,119100,general,0,Alto vol. · compl. media
+2020,120101,general,0,Alto vol. · compl. media
+2020,121109,general,0,Alto vol. · compl. media
+2020,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,122100,general,0,Alto vol. · compl. media
+2020,123100,general,0,Alto vol. · compl. media
+2020,124105,general,0,Alto vol. · compl. media
+2020,125100,general,0,Alto vol. · compl. media
+2020,126100,general,0,Alto vol. · compl. media
+2020,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2020,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,101100,general,0,Alto vol. · compl. media
+2021,102100,general,0,Alto vol. · compl. media
+2021,103100,general,0,Alto vol. · compl. media
+2021,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,104100,general,0,Alto vol. · compl. media
+2021,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,105100,general,0,Alto vol. · compl. media
+2021,105101,general,0,Alto vol. · compl. media
+2021,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,106100,general,0,Alto vol. · compl. media
+2021,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2021,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,107100,general,0,Alto vol. · compl. media
+2021,107101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,108100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,108101,general,0,Alto vol. · compl. media
+2021,109100,general,0,Alto vol. · compl. media
+2021,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2021,110100,general,0,Alto vol. · compl. media
+2021,110120,general,0,Alto vol. · compl. media
+2021,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,111100,general,0,Alto vol. · compl. media
+2021,111101,general,0,Alto vol. · compl. media
+2021,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2021,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2021,112101,general,0,Alto vol. · compl. media
+2021,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2021,112103,monográfico,-1,Institutos monográficos
+2021,112104,monográfico,-1,Institutos monográficos
+2021,113100,general,0,Alto vol. · compl. media
+2021,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2021,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,113180,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,114101,general,0,Alto vol. · compl. media
+2021,114103,general,0,Alto vol. · compl. media
+2021,114105,general,0,Alto vol. · compl. media
+2021,115100,general,0,Alto vol. · compl. media
+2021,115107,general,0,Alto vol. · compl. media
+2021,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,116100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,116105,general,0,Alto vol. · compl. media
+2021,116108,general,0,Alto vol. · compl. media
+2021,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,117101,general,0,Alto vol. · compl. media
+2021,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,118100,general,0,Alto vol. · compl. media
+2021,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,119100,general,0,Alto vol. · compl. media
+2021,120101,general,0,Alto vol. · compl. media
+2021,121109,general,0,Alto vol. · compl. media
+2021,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,122100,general,0,Alto vol. · compl. media
+2021,123100,general,0,Alto vol. · compl. media
+2021,124105,general,0,Alto vol. · compl. media
+2021,125100,general,0,Alto vol. · compl. media
+2021,126100,general,0,Alto vol. · compl. media
+2021,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2021,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,101100,general,0,Alto vol. · compl. media
+2022,102100,general,0,Alto vol. · compl. media
+2022,103100,general,0,Alto vol. · compl. media
+2022,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,104100,general,0,Alto vol. · compl. media
+2022,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,105100,general,0,Alto vol. · compl. media
+2022,105101,general,0,Alto vol. · compl. media
+2022,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,106100,general,0,Alto vol. · compl. media
+2022,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2022,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,107100,general,0,Alto vol. · compl. media
+2022,107101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,108100,general,0,Alto vol. · compl. media
+2022,108101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,109100,general,0,Alto vol. · compl. media
+2022,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2022,110100,general,0,Alto vol. · compl. media
+2022,110120,general,0,Alto vol. · compl. media
+2022,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,111100,general,0,Alto vol. · compl. media
+2022,111101,general,0,Alto vol. · compl. media
+2022,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2022,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2022,112101,general,0,Alto vol. · compl. media
+2022,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2022,112103,monográfico,-1,Institutos monográficos
+2022,112104,monográfico,-1,Institutos monográficos
+2022,113100,general,0,Alto vol. · compl. media
+2022,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2022,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,113180,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,114101,general,0,Alto vol. · compl. media
+2022,114103,general,0,Alto vol. · compl. media
+2022,114105,general,0,Alto vol. · compl. media
+2022,115100,general,0,Alto vol. · compl. media
+2022,115107,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,116100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,116105,general,0,Alto vol. · compl. media
+2022,116108,general,0,Alto vol. · compl. media
+2022,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,117101,general,0,Alto vol. · compl. media
+2022,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,118100,general,0,Alto vol. · compl. media
+2022,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,119100,general,0,Alto vol. · compl. media
+2022,120101,general,0,Alto vol. · compl. media
+2022,121109,general,0,Alto vol. · compl. media
+2022,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,122100,general,0,Alto vol. · compl. media
+2022,123100,general,0,Alto vol. · compl. media
+2022,124105,general,0,Alto vol. · compl. media
+2022,125100,general,0,Alto vol. · compl. media
+2022,126100,general,0,Alto vol. · compl. media
+2022,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2022,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,101100,general,0,Alto vol. · compl. media
+2023,102100,general,0,Alto vol. · compl. media
+2023,103100,general,0,Alto vol. · compl. media
+2023,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,104100,general,0,Alto vol. · compl. media
+2023,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,105100,general,0,Alto vol. · compl. media
+2023,105101,general,0,Alto vol. · compl. media
+2023,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,106100,general,0,Alto vol. · compl. media
+2023,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2023,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,107100,general,0,Alto vol. · compl. media
+2023,107101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,108100,general,0,Alto vol. · compl. media
+2023,108101,general,0,Alto vol. · compl. media
+2023,109100,general,0,Alto vol. · compl. media
+2023,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2023,110100,general,0,Alto vol. · compl. media
+2023,110110,monográfico,-1,Institutos monográficos
+2023,110120,general,0,Alto vol. · compl. media
+2023,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,111100,general,0,Alto vol. · compl. media
+2023,111101,general,0,Alto vol. · compl. media
+2023,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2023,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2023,112101,general,0,Alto vol. · compl. media
+2023,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2023,112103,monográfico,-1,Institutos monográficos
+2023,112104,monográfico,-1,Institutos monográficos
+2023,113100,general,0,Alto vol. · compl. media
+2023,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2023,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,113180,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,114101,general,0,Alto vol. · compl. media
+2023,114103,general,0,Alto vol. · compl. media
+2023,114105,general,0,Alto vol. · compl. media
+2023,115100,general,0,Alto vol. · compl. media
+2023,115107,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,116100,general,0,Alto vol. · compl. media
+2023,116105,general,0,Alto vol. · compl. media
+2023,116108,general,0,Alto vol. · compl. media
+2023,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,117101,general,0,Alto vol. · compl. media
+2023,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,118100,general,0,Alto vol. · compl. media
+2023,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,118106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,119100,general,0,Alto vol. · compl. media
+2023,119101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,120101,general,0,Alto vol. · compl. media
+2023,121109,general,0,Alto vol. · compl. media
+2023,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,122100,general,0,Alto vol. · compl. media
+2023,123100,general,0,Alto vol. · compl. media
+2023,124105,general,0,Alto vol. · compl. media
+2023,125100,general,0,Alto vol. · compl. media
+2023,126100,general,0,Alto vol. · compl. media
+2023,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2023,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,101100,general,0,Alto vol. · compl. media
+2024,102100,general,0,Alto vol. · compl. media
+2024,103100,general,0,Alto vol. · compl. media
+2024,103101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,104100,general,0,Alto vol. · compl. media
+2024,104103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,105100,general,0,Alto vol. · compl. media
+2024,105101,general,0,Alto vol. · compl. media
+2024,105102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,106100,general,0,Alto vol. · compl. media
+2024,106102,general,2,Vol. medio · alta compl. · sin maternidad
+2024,106103,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,107100,general,0,Alto vol. · compl. media
+2024,107101,general,0,Alto vol. · compl. media
+2024,107102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,108100,general,0,Alto vol. · compl. media
+2024,108101,general,0,Alto vol. · compl. media
+2024,109100,general,0,Alto vol. · compl. media
+2024,109101,general,2,Vol. medio · alta compl. · sin maternidad
+2024,110100,general,0,Alto vol. · compl. media
+2024,110110,monográfico,-1,Institutos monográficos
+2024,110120,general,0,Alto vol. · compl. media
+2024,110130,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,110150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,111100,general,0,Alto vol. · compl. media
+2024,111101,general,0,Alto vol. · compl. media
+2024,111195,general,2,Vol. medio · alta compl. · sin maternidad
+2024,112100,general,2,Vol. medio · alta compl. · sin maternidad
+2024,112101,general,0,Alto vol. · compl. media
+2024,112102,general,2,Vol. medio · alta compl. · sin maternidad
+2024,112103,monográfico,-1,Institutos monográficos
+2024,112104,monográfico,-1,Institutos monográficos
+2024,113100,general,0,Alto vol. · compl. media
+2024,113130,general,2,Vol. medio · alta compl. · sin maternidad
+2024,113150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,113180,general,0,Alto vol. · compl. media
+2024,114101,general,0,Alto vol. · compl. media
+2024,114103,general,0,Alto vol. · compl. media
+2024,114105,general,0,Alto vol. · compl. media
+2024,115100,general,0,Alto vol. · compl. media
+2024,115107,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,115110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,116100,general,0,Alto vol. · compl. media
+2024,116105,general,0,Alto vol. · compl. media
+2024,116107,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,116108,general,0,Alto vol. · compl. media
+2024,116110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,116111,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,117101,general,0,Alto vol. · compl. media
+2024,117102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,118100,general,0,Alto vol. · compl. media
+2024,118105,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,118106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,119100,general,0,Alto vol. · compl. media
+2024,119101,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,119102,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,120101,general,0,Alto vol. · compl. media
+2024,121109,general,0,Alto vol. · compl. media
+2024,121110,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,121114,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,121117,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,121121,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,122100,general,0,Alto vol. · compl. media
+2024,123100,general,0,Alto vol. · compl. media
+2024,124105,general,0,Alto vol. · compl. media
+2024,125100,general,0,Alto vol. · compl. media
+2024,126100,general,0,Alto vol. · compl. media
+2024,128109,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,129100,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,129106,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,133150,general,1,Bajo vol. · baja compl. · alta ambulatorización
+2024,200717,general,2,Vol. medio · alta compl. · sin maternidad

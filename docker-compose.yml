@@ -1,0 +1,9 @@
+services:
+  peer-groups:
+    build: .
+    image: peer-groups-hospitales-chile
+    container_name: peer-groups
+    volumes:
+      # los resultados y las figuras quedan en el disco del host
+      - ./outputs:/app/outputs
+      - ./docs/fig:/app/docs/fig
