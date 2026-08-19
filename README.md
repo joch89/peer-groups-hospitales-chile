@@ -140,14 +140,11 @@ src/
   figuras.py                       figuras 1-6
   exportar_excel.py                regenera el .xlsx desde el .csv
 docs/
-  informe_tripod_ai.pdf            informe metodológico (formato TRIPOD-AI)
-  informe_aplicacion.pdf           aplicación a los indicadores de eficiencia
-  carrusel_peer_groups.pdf         resumen visual
-  fig/, fig_ind/                   figuras
+  fig/                             figuras del modelo (las 1-6 las regenera figuras.py)
 ```
 
-El informe interactivo del modelo y el tablero de indicadores se publican aparte, para no
-cargar el repositorio con 10 MB de HTML:
+El repositorio contiene el modelo, sus datos y su verificación. Los informes navegables
+del proyecto se consultan en línea:
 
 - [Informe del modelo](https://joch89.github.io/proyectos.github.io/informes/peer-groups-3-modelo.html)
 - [Tablero de indicadores por grupo](https://joch89.github.io/proyectos.github.io/informes/peer-groups-3-tablero.html)
